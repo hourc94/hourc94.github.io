@@ -257,7 +257,7 @@ export default function Page() {
             collegeWebsite: '学院官网',
             introTitle: '个人简介',
             intro: [
-                '侯瑞超，男，中国药科大学副教授、硕士生导师。毕业于南京大学计算机科学与技术系，获得工学博士学位，并入选南京大学优秀博士创新能力提升计划，获江苏省青年科技人才托举工程资助。现担任江苏省信息技术应用学会具身智能专委会副秘书长。目前主要从事面向药物发现的人工智能技术研究和转化落地。先后主持国家级项目1项，作为骨干成员参与多项国家级、省部级科技项目。在TCSVT、PR、TCI等国际高水平刊物上发表论文40余篇，其中2篇入选ESI高被引论文；授权发明专利3项，登记软件著作权12项。',
+                '侯瑞超，男，中国药科大学副教授、硕士生导师。毕业于南京大学计算机科学与技术系，获得工学博士学位，并入选南京大学优秀博士创新能力提升计划，获江苏省青年科技人才托举工程资助。现担任江苏省信息技术应用学会具身智能专委会副秘书长。目前主要从事面向药物发现的人工智能技术研究和转化落地。先后主持国家级项目1项，作为骨干成员参与多项国家级、省部级科技项目。在TMM、TCSVT、TCI等国际高水平刊物上发表论文40余篇，其中2篇入选ESI高被引论文；授权发明专利3项，登记软件著作权12项。',
             ],
             workTitle: '工作经历',
             work: [
@@ -273,6 +273,7 @@ export default function Page() {
             newsTitle: '动态',
             news: [
                 '招生信息：长期招收对药学人工智能、计算机交叉、具身智能等前沿交叉领域感兴趣的博士生、硕士生和本科生，欢迎联系：rchou@cpu.edu.cn。',
+                '2026年11月23日，指导学生获第八届全球校园人工智能算法精英大赛算法挑战赛道省赛一等奖、国赛三等奖。',
                 '2026年7月15日，荣获中国指挥与控制学会科技进步奖一等奖。',
                 '2026年6月7日，指导学生获第十五届“挑战杯”中国大学生创业计划竞赛江苏省一等奖。',
             ],
@@ -286,7 +287,7 @@ export default function Page() {
             patentsTitle: '发明专利',
             softwareTitle: '软件著作权',
             papers: [
-                '在 TCSVT、PR、TCI 等国际高水平刊物上发表论文40余篇，引用超过1000余次，其中2篇入选 ESI 高被引论文。',
+                '在 TMM、TCSVT、TCI 等国际高水平刊物上发表论文40余篇，引用超过1000余次，其中2篇入选 ESI 高被引论文。',
                 '申请或授权发明专利13项，登记软件著作权12项。',
             ],
             admissionTitle: '招生信息',
@@ -319,7 +320,7 @@ export default function Page() {
             collegeWebsite: 'College Profile',
             introTitle: 'Biography',
             intro: [
-                'Ruichao Hou is an Associate Professor and Master Supervisor at China Pharmaceutical University. He received his Ph.D. in Engineering from the Department of Computer Science and Technology, Nanjing University, and was selected for the Excellent Doctoral Innovation Capability Enhancement Program of Nanjing University and funded by the Jiangsu Provincial Young Science and Technology Talent Support Program. He currently serves as Deputy Secretary-General of the Embodied Intelligence Committee of Jiangsu Information Technology Application Society. His current research focuses on artificial intelligence technologies for drug discovery and translational applications. He has led one national-level project and participated as a key member in multiple national and provincial science and technology projects. He has published over 40 papers in leading international venues including TCSVT, PR, and TCI, with two ESI Highly Cited Papers; he has been granted 3 invention patents and registered 12 software copyrights.',
+                'Ruichao Hou is an Associate Professor and Master Supervisor at China Pharmaceutical University. He received his Ph.D. in Engineering from the Department of Computer Science and Technology, Nanjing University, and was selected for the Excellent Doctoral Innovation Capability Enhancement Program of Nanjing University and funded by the Jiangsu Provincial Young Science and Technology Talent Support Program. He currently serves as Deputy Secretary-General of the Embodied Intelligence Committee of Jiangsu Information Technology Application Society. His current research focuses on artificial intelligence technologies for drug discovery and translational applications. He has led one national-level project and participated as a key member in multiple national and provincial science and technology projects. He has published over 40 papers in leading international venues including TMM, TCSVT, and TCI, with two ESI Highly Cited Papers; he has been granted 3 invention patents and registered 12 software copyrights.',
             ],
             workTitle: 'Work Experience',
             work: [
@@ -335,6 +336,7 @@ export default function Page() {
             newsTitle: 'News',
             news: [
                 'Admissions: We welcome Ph.D., master’s, and undergraduate students interested in pharmaceutical AI, computer science intersections, and embodied intelligence. Contact: rchou@cpu.edu.cn.',
+                'November 23, 2026: Supervised students won the provincial first prize and national third prize in the Algorithm Challenge track of the 8th Global Campus AI Algorithm Elite Competition.',
                 'July 15, 2026: Received the First Prize of the Science and Technology Progress Award from the Chinese Institute of Command and Control.',
                 'June 7, 2026: Supervised students won the Jiangsu Provincial First Prize in the 15th “Challenge Cup” Chinese College Students Entrepreneurship Plan Competition.',
             ],
@@ -348,7 +350,7 @@ export default function Page() {
             patentsTitle: 'Invention Patents',
             softwareTitle: 'Software Copyrights',
             papers: [
-                'Published over 40 papers in leading international journals including TCSVT, PR, and TCI, with more than 1,000 citations and two ESI Highly Cited Papers.',
+                'Published over 40 papers in leading international journals including TMM, TCSVT, and TCI, with more than 1,000 citations and two ESI Highly Cited Papers.',
                 'Filed or granted 13 invention patents and registered 12 software copyrights.',
             ],
             admissionTitle: 'Admission',
@@ -415,8 +417,8 @@ export default function Page() {
             label: isZh ? '论文发表' : 'Publications',
             value: '40+',
             description: isZh
-                ? '在 TCSVT、PR、TCI 等国际高水平刊物发表论文40余篇。'
-                : 'Published over 40 papers in leading venues including TCSVT, PR, and TCI.',
+                ? '在 TMM、TCSVT、TCI 等国际高水平刊物发表论文40余篇。'
+                : 'Published over 40 papers in leading venues including TMM, TCSVT, and TCI.',
         },
         {
             label: isZh ? '论文引用' : 'Citations',
@@ -960,7 +962,7 @@ export default function Page() {
                     </div>
                 </header>
 
-                <main className={`${activeSection === 'achievements' ? 'max-w-screen-2xl' : 'max-w-6xl'} mx-auto px-6 py-12`}>
+                <main className="max-w-6xl mx-auto px-6 py-12">
                     <div
                         className={`transition-all duration-700 ${
                             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
