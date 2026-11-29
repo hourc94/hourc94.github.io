@@ -456,6 +456,11 @@ export default function Page() {
             year: '2026',
             papers: [
                 {
+                    title: 'FARS: Frequency-Aware Radial Subgraph Learning for Drug Repositioning',
+                    authors: 'Ruichao Hou, Jiaqi Cao, Cong Pian, Tongwei Ren, and Yong Yang',
+                    venue: 'IEEE Journal of Biomedical and Health Informatics (JBHI), 2026, DOI: 10.1109/JBHI.2026.3757961',
+                },
+                {
                     title: 'SPLG-Mamba: Structure-Preserving Local-Global Mamba Network for Salient Object Detection in Optical Remote Sensing Images',
                     authors: 'Yi Xu, Ruichao Hou, Tongwei Ren, and Gangshan Wu',
                     venue: 'IEEE Transactions on Geoscience and Remote Sensing (TGRS), 2026, DOI: 10.1109/TGRS.2026.3749809',
