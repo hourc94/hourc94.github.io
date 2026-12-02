@@ -257,7 +257,7 @@ export default function Page() {
             collegeWebsite: '学院官网',
             introTitle: '个人简介',
             intro: [
-                '侯瑞超，男，中国药科大学副教授、硕士生导师。毕业于南京大学计算机科学与技术系，获得工学博士学位，并入选南京大学优秀博士创新能力提升计划，获江苏省青年科技人才托举工程资助。现担任江苏省信息技术应用学会具身智能专委会副秘书长。目前主要从事面向药物发现的人工智能技术研究和转化落地。先后主持国家级项目1项，作为骨干成员参与多项国家级、省部级科技项目。在TMM、TCSVT、TCI等国际高水平刊物上发表论文40余篇，其中2篇入选ESI高被引论文；授权发明专利3项，登记软件著作权12项。',
+                '侯瑞超，男，中国药科大学副教授、硕士生导师。毕业于南京大学计算机科学与技术系，获得工学博士学位，并入选南京大学优秀博士创新能力提升计划，获江苏省青年科技人才托举工程资助。现担任江苏省信息技术应用学会具身智能专委会副秘书长。目前主要从事面向药物发现的人工智能技术研究和转化落地。先后主持国家级项目1项，作为骨干成员参与多项国家级、省部级科技项目。在TMM、TCSVT、TCI等国际高水平刊物上发表论文50余篇，其中2篇入选ESI高被引论文；授权发明专利3项，登记软件著作权12项。',
             ],
             workTitle: '工作经历',
             work: [
@@ -287,7 +287,7 @@ export default function Page() {
             patentsTitle: '发明专利',
             softwareTitle: '软件著作权',
             papers: [
-                '在 TMM、TCSVT、TCI 等国际高水平刊物上发表论文40余篇，引用超过1000余次，其中2篇入选 ESI 高被引论文。',
+                '在 TMM、TCSVT、TCI 等国际高水平刊物上发表论文50余篇，引用超过1000余次，其中2篇入选 ESI 高被引论文。',
                 '申请或授权发明专利13项，登记软件著作权12项。',
             ],
             admissionTitle: '招生信息',
@@ -320,7 +320,7 @@ export default function Page() {
             collegeWebsite: 'College Profile',
             introTitle: 'Biography',
             intro: [
-                'Ruichao Hou is an Associate Professor and Master Supervisor at China Pharmaceutical University. He received his Ph.D. in Engineering from the Department of Computer Science and Technology, Nanjing University, and was selected for the Excellent Doctoral Innovation Capability Enhancement Program of Nanjing University and funded by the Jiangsu Provincial Young Science and Technology Talent Support Program. He currently serves as Deputy Secretary-General of the Embodied Intelligence Committee of Jiangsu Information Technology Application Society. His current research focuses on artificial intelligence technologies for drug discovery and translational applications. He has led one national-level project and participated as a key member in multiple national and provincial science and technology projects. He has published over 40 papers in leading international venues including TMM, TCSVT, and TCI, with two ESI Highly Cited Papers; he has been granted 3 invention patents and registered 12 software copyrights.',
+                'Ruichao Hou is an Associate Professor and Master Supervisor at China Pharmaceutical University. He received his Ph.D. in Engineering from the Department of Computer Science and Technology, Nanjing University, and was selected for the Excellent Doctoral Innovation Capability Enhancement Program of Nanjing University and funded by the Jiangsu Provincial Young Science and Technology Talent Support Program. He currently serves as Deputy Secretary-General of the Embodied Intelligence Committee of Jiangsu Information Technology Application Society. His current research focuses on artificial intelligence technologies for drug discovery and translational applications. He has led one national-level project and participated as a key member in multiple national and provincial science and technology projects. He has published over 50 papers in leading international venues including TMM, TCSVT, and TCI, with two ESI Highly Cited Papers; he has been granted 3 invention patents and registered 12 software copyrights.',
             ],
             workTitle: 'Work Experience',
             work: [
@@ -350,7 +350,7 @@ export default function Page() {
             patentsTitle: 'Invention Patents',
             softwareTitle: 'Software Copyrights',
             papers: [
-                'Published over 40 papers in leading international journals including TMM, TCSVT, and TCI, with more than 1,000 citations and two ESI Highly Cited Papers.',
+                'Published over 50 papers in leading international journals including TMM, TCSVT, and TCI, with more than 1,000 citations and two ESI Highly Cited Papers.',
                 'Filed or granted 13 invention patents and registered 12 software copyrights.',
             ],
             admissionTitle: 'Admission',
@@ -415,10 +415,10 @@ export default function Page() {
     const achievements = [
         {
             label: isZh ? '论文发表' : 'Publications',
-            value: '40+',
+            value: '50+',
             description: isZh
-                ? '在 TMM、TCSVT、TCI 等国际高水平刊物发表论文40余篇。'
-                : 'Published over 40 papers in leading venues including TMM, TCSVT, and TCI.',
+                ? '在 TMM、TCSVT、TCI 等国际高水平刊物发表论文50余篇。'
+                : 'Published over 50 papers in leading venues including TMM, TCSVT, and TCI.',
         },
         {
             label: isZh ? '论文引用' : 'Citations',
